@@ -1,0 +1,19 @@
+# Virtual environment & Python cache
+.venv/
+__pycache__/
+*.py[cod]
+
+# Media & pipeline outputs (keep private/GPS files local)
+sample_videos/
+output_test/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.srt
+*.edl
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
