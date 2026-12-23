@@ -12,6 +12,7 @@ output_test/
 *.wav
 *.srt
 *.edl
+*.fcpxml
 
 # OS & editor files
 .DS_Store
